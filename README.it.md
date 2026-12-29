@@ -1,0 +1,20 @@
+# PONG
+
+[English](README.md) | **Italiano**
+
+## Informazioni su questo repository
+
+Questo repository è un fork di [flightcrank/pong](https://github.com/flightcrank/pong), un gioco di Pong scritto in C con la libreria SDL da flightcrank (2012, portato a SDL 2 nel 2019). Il repository non ha un file di licenza. Rispetto all'originale, questo fork (2023) aggiunge un progetto di Visual Studio 2022 e l'audio con SDL2_mixer, rinomina il sorgente da `pong.c` a `main.c` e sposta le bitmap in `img`.
+
+| File o cartella | Contenuto |
+| --- | --- |
+| `main.c` | Tutto il gioco, 907 righe. Apre una finestra di 640×480; il giocatore muove la racchetta di destra, il computer quella di sinistra, e vince chi arriva per primo a 10 punti. Schermata del titolo, punteggio e schermata di game over sono disegnati a partire dalle bitmap. |
+| `img` | `title.bmp`, `numbermap.bmp` (le cifre del punteggio) e `gameover.bmp`. |
+| `sound` | 5 file `.wav`: la musica, riprodotta a ciclo continuo, e i suoni per il colpo della pallina, il punto e il game over. `711657__discofield__stone-crash.wav` non viene caricato dal codice. |
+| `Pong.sln`, `Pong.vcxproj` | Progetto di Visual Studio (strumenti v143). La configurazione Debug x64 cerca SDL2 2.28.5 e SDL2_mixer 2.6.3 in `C:\SDL` e collega `SDL2.lib`, `SDL2main.lib` e `SDL2_mixer.lib`; le altre configurazioni non hanno impostazioni per SDL. |
+
+Il comando `gcc pong.c ...` del README originale usa il nome del file precedente alla ridenominazione: il sorgente ora è `main.c` e richiede anche SDL2_mixer.
+
+**Modifica in questo fork, 29 dicembre 2026.** `main.c` ora include `<string.h>`, necessario per `strcmp`. Il gioco non è stato compilato in quella data: SDL2 e SDL2_mixer non erano installati sulla macchina usata.
+
+Il README originale, in inglese, con i comandi di gioco e le immagini, è in [README.md](README.md).

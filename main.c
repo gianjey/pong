@@ -18,6 +18,7 @@
 #include <SDL_mixer.h> //SDL Mixer version 2.6.3
 #include <stdlib.h>
 #include <stdio.h>
+#include <string.h>
 
 #define SCREEN_WIDTH 640	//window height
 #define SCREEN_HEIGHT 480	//window width
