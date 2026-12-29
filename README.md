@@ -15,7 +15,7 @@ This repository is a fork of [flightcrank/pong](https://github.com/flightcrank/p
 
 The `gcc pong.c ...` command in the original text below uses the file name from before the rename: the source is now `main.c` and it also needs SDL2_mixer.
 
-**Change in this fork, 29 December 2026.** `main.c` now includes `<string.h>`, needed for `strcmp`. The game was not built that day: SDL2 and SDL2_mixer were not installed on the machine used.
+**Change in this fork, 29 December 2026.** `main.c` now includes `<string.h>`, needed for `strcmp`. On the same day `Pong.sln` was built as it is (Debug x64) in a copy of the repository, with MSBuild from Visual Studio 2026 (v143 toolset, MSVC 14.44) and the official development packages of SDL2 2.28.5 and SDL2_mixer 2.6.3 installed under `C:\SDL`: `main.c` compiles without warnings and `Pong.exe` links without errors. The game was not started, and the other three configurations, which have no SDL settings, were not built.
 
 ---
 
